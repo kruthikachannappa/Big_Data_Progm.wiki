@@ -4,7 +4,7 @@ Problem Statements:
 
 1.Counting the frequency of words in the given input with Map-Reduce algorithm
 
-2.Counting the frequency of odd number and even numbers in the given input with Map-Reduce algorithm.
+2. Counting the frequency of odd number and even numbers in the given input with Map-Reduce algorithm.
 
 3.Using use case 1 Count the frequency of characters in the given input with Map-Reduce algorithm.
 
@@ -14,9 +14,17 @@ Input:
 
 ![](https://raw.githubusercontent.com/kruthikachannappa/Big_Data_Progm/master/ICP_2/1.JPG)
 
-
+![](https://raw.githubusercontent.com/kruthikachannappa/Big_Data_Progm/master/ICP_2/2.JPG)
 
 Output:
+
+![](https://raw.githubusercontent.com/kruthikachannappa/Big_Data_Progm/master/ICP_2/3.JPG)
+
+![](https://raw.githubusercontent.com/kruthikachannappa/Big_Data_Progm/master/ICP_2/4.png)
+
+![](https://raw.githubusercontent.com/kruthikachannappa/Big_Data_Progm/master/ICP_2/5.png)
+
+![](https://raw.githubusercontent.com/kruthikachannappa/Big_Data_Progm/master/ICP_2/6.png)
 
 
 
