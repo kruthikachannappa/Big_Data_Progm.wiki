@@ -30,7 +30,15 @@
 
 **Configurations**:
 
-While creating the project in Eclipse, We configured all the JAR files and Libraries.
+create the project and add the JAR files to it using the following steps:
+
+1.create new java project > Add external libraries> usr> lib> hadoop>(All hadoop libraries)
+
+2.Add external libraries> usr> lib> hadoop>client>(All hadoop libraries)>finish
+
+3.export the project as a jar file using the following steps:
+
+4.RightClick on projectName>Export>java>jar file>browse>finish.
 
 **Limitations**:
 
