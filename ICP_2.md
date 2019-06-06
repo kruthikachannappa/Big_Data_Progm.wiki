@@ -10,6 +10,8 @@
 
 **Features**:
 
+1.Output of the #2 problem are copied to different file using 'MultipleOutput' feature i.e even and odd data to respective different files.
+
 **Input**:
 
 ![](https://raw.githubusercontent.com/kruthikachannappa/Big_Data_Progm/master/ICP_2/1.JPG)
