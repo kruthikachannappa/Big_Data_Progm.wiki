@@ -12,7 +12,7 @@ Features:
 
 Input:
 
-https://github.com/kruthikachannappa/Big_Data_Progm/blob/master/ICP_2/1.JPG
+![](https://raw.githubusercontent.com/kruthikachannappa/Big_Data_Progm/master/ICP_2/1.JPG)
 
 
 
