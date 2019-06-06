@@ -4,7 +4,7 @@ Problem Statements:
 
 1.Counting the frequency of words in the given input with Map-Reduce algorithm
 
-2. Counting the frequency of odd number and even numbers in the given input with Map-Reduce algorithm.
+2.Counting the frequency of odd number and even numbers in the given input with Map-Reduce algorithm.
 
 3.Using use case 1 Count the frequency of characters in the given input with Map-Reduce algorithm.
 
@@ -26,20 +26,14 @@ Output:
 
 ![](https://raw.githubusercontent.com/kruthikachannappa/Big_Data_Progm/master/ICP_2/6.png)
 
-
-
-
-
-
-
-
-
 Configurations:
 
 While creating the project in Eclipse, We configured all the JAR files and Libraries.
+
 Limitations:
 
-Word-Count and Character-Count both are case-sensitive.
+1.Word-Count and Character-Count both are case-sensitive.
+
 References:
 
 1.https://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html
