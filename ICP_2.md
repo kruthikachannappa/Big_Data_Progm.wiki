@@ -1,6 +1,6 @@
-In Class programming: 2
+**In Class programming**: 2
 
-Problem Statements:
+**Problem Statements**:
 
 1.Counting the frequency of words in the given input with Map-Reduce algorithm
 
@@ -8,15 +8,15 @@ Problem Statements:
 
 3.Using use case 1 Count the frequency of characters in the given input with Map-Reduce algorithm.
 
-Features:
+**Features**:
 
-Input:
+**Input**:
 
 ![](https://raw.githubusercontent.com/kruthikachannappa/Big_Data_Progm/master/ICP_2/1.JPG)
 
 ![](https://raw.githubusercontent.com/kruthikachannappa/Big_Data_Progm/master/ICP_2/2.JPG)
 
-Output:
+**Output**:
 
 ![](https://raw.githubusercontent.com/kruthikachannappa/Big_Data_Progm/master/ICP_2/3.JPG)
 
@@ -26,14 +26,14 @@ Output:
 
 ![](https://raw.githubusercontent.com/kruthikachannappa/Big_Data_Progm/master/ICP_2/6.png)
 
-Configurations:
+**Configurations**:
 
 While creating the project in Eclipse, We configured all the JAR files and Libraries.
 
-Limitations:
+**Limitations**:
 
 1.Word-Count and Character-Count both are case-sensitive.
 
-References:
+**References**:
 
 1.https://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html
