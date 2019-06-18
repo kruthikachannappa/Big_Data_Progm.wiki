@@ -100,7 +100,7 @@ Limitations
 
 1. Sqoop cannot be paused and resumed. It is an atomic step. If it is failed we need to clear things up and start again.
 
-2.It uses a JDBC connection to connect with RDBMS based on data stores, and this can be inefficient and less performance.
+2. It uses a JDBC connection to connect with RDBMS based on data stores, and this can be inefficient and less performance.
 
 References:
 1. http://sqoop.apache.org/
