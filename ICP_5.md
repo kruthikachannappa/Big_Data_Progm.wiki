@@ -34,6 +34,8 @@ Inputs:
 
 #2 b export tables to relational database through HIVE using Sqoop
 
+![](https://github.com/kruthikachannappa/Big_Data_Progm/blob/master/ICP_5/Screenshot/2b.JPG?raw=true)
+
 #3 Datasets are already provided.
 
 Outputs
