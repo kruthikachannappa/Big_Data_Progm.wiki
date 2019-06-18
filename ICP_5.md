@@ -1,4 +1,5 @@
 Problem statement
+
 1.Use Sqoop to import and export mySQL Tables to HDFS.
 
 2.Create Hive Tables through HQL Script , Use Sqoop to import and export tables to Relational Databases
@@ -18,6 +19,7 @@ Features:
 2.Full data upload to multiple databases using single command
 
 Inputs:
+
 #1 a. import from Mysql to hdfs
 
 ![](https://github.com/kruthikachannappa/Big_Data_Progm/blob/master/ICP_5/Screenshot/Mysql_tablecontents.JPG?raw=true)
@@ -38,13 +40,15 @@ Outputs
 
 #1 a. import from Mysql to hdfs
 
-sqoop import --connect jdbc:mysql://localhost/Test --username root --password cloudera --table student_info --m 1  --target-dir /sqoopimports/ --as-textfile 
+sqoop import --connect jdbc:mysql://localhost/Test --username root --password cloudera --table student_info --m 1
+--target-dir /sqoopimports/ --as-textfile 
 
 ![](https://github.com/kruthikachannappa/Big_Data_Progm/blob/master/ICP_5/Screenshot/Sqoop_imports.JPG?raw=true)
 
 #1 b. export from hdfs to mysql
 
-sqoop export --connect jdbc:mysql://localhost/Test --username root --password cloudera --table college_info --export-dir /sqoopfiles/export_files
+sqoop export --connect jdbc:mysql://localhost/Test --username root --password cloudera --table college_info 
+--export-dir /sqoopfiles/export_files
 
 ![](https://github.com/kruthikachannappa/Big_Data_Progm/blob/master/ICP_5/Screenshot/mysql_exported_data.JPG?raw=true)
 
@@ -63,13 +67,14 @@ sqoop export --connect jdbc:mysql://localhost/Test --username root --password cl
 
 ![](https://github.com/kruthikachannappa/Big_Data_Progm/blob/master/ICP_5/Screenshot/hive_export_op.JPG?raw=true)
 
-#3 a.
-#pattern identifier
+#3 a.pattern identifier
+
 sqoop import --connect jdbc:mysql://localhost/Test --username root --password cloudera --query "SELECT *  FROM shakspear WHERE All_lines  LIKE '%__c%' AND  \$CONDITIONS" --m 1  --target-dir /pattern/identifier.txt --hive-import --create-hive-table --hive-table default.optimizer -m 1
 
 ![](https://github.com/kruthikachannappa/Big_Data_Progm/blob/master/ICP_5/Screenshot/wordcount_op.JPG?raw=true)
 
 #3 b
+
 sqoop import --connect jdbc:mysql://localhost/Test --username root --password cloudera --query "SELECT All_lines, wordcount(All_lines) as "Words" from shakspear WHERE  \$CONDITIONS" --m 1  --target-dir /shakspear/wordcount.txt --hive-import --create-hive-table --hive-table default.shakspear -m 1
 
 ![](https://github.com/kruthikachannappa/Big_Data_Progm/blob/master/ICP_5/Screenshot/identifier_op.JPG?raw=true)
