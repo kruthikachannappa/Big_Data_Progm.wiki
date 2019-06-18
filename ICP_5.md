@@ -18,7 +18,7 @@ Features:
 2.Full data upload to multiple databases using single command
 
 Inputs:
-# 1 a. import from Mysql to hdfs
+#1 a. import from Mysql to hdfs
 
 ![](https://github.com/kruthikachannappa/Big_Data_Progm/blob/master/ICP_5/Screenshot/Mysql_tablecontents.JPG?raw=true)
 
