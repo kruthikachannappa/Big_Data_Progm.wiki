@@ -3,11 +3,12 @@ Problem statement:
 Demonstrate the cassandra querries by creating the table,copying the data from local into table and manipulating the data.
 
 Features:
+
 1. It is an open-source tool.
 
-2.Apache Cassandra follows peer-to-peer architecture. Therefore, there is no single point of failure
+2. Apache Cassandra follows peer-to-peer architecture. Therefore, there is no single point of failure
 
-3.Elastic Scalability is one of the biggest advantages. That is, you can easily scale-up or scale-down the cluster in Cassandra.
+3. Elastic Scalability is one of the biggest advantages. That is, you can easily scale-up or scale-down the cluster in Cassandra.
 
 Input and outputs:
 
