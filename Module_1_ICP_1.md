@@ -15,7 +15,7 @@ c.Reusability:we can reuse the Spark code for batch-processing,
 
 Inputs And Outputs:
 
-1. wordcount using Spark-scala:
+1. wordcount using Spark-scala: [view code](https://github.com/kruthikachannappa/Big_Data_Progm/blob/master/Module_2/ICP_1/src/main/scala/wordcount.scala)
 
 input:
 
@@ -25,7 +25,7 @@ output:
 
 ![](https://github.com/kruthikachannappa/Big_Data_Progm/blob/master/Module_2/ICP_1/screenshots/1_2.PNG?raw=true)
 
-2. Secondary sorting:
+2. Secondary sorting:[view code](https://github.com/kruthikachannappa/Big_Data_Progm/blob/master/Module_2/ICP_1/src/main/scala/secondarysort.scala)
 
 input:
 
